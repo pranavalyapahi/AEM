@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="2000" viewBox="0 0 2000 2000" role="img" aria-label="AEM watermark logo">
+  <defs>
+    <style type="text/css">@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap');</style>
+  </defs>
+  <!-- Colors -->
+  <g fill="none" fill-rule="evenodd">
+    <!-- Outer ring -->
+    <circle cx="1000" cy="1000" r="820" stroke="#0B6B6B" stroke-width="80"/>
+
+    <!-- Inner decorative thin ring -->
+    <circle cx="1000" cy="1000" r="720" stroke="#0B6B6B" stroke-width="18" opacity="0.95"/>
+
+    <!-- Person silhouette (simplified) -->
+    <g transform="translate(0, -60)" fill="#0B6B6B">
+      <!-- head -->
+      <circle cx="1000" cy="760" r="90" />
+      <!-- arms/body -->
+      <path d="M770 920 C830 820 920 760 1000 760 C1080 760 1170 820 1230 920 C1180 880 1100 840 1000 860 C900 840 820 880 770 920 Z" />
+      <!-- torso base rectangle to form AEM area spacing -->
+    </g>
+
+    <!-- Center letters AEM -->
+    <text x="1000" y="1180" text-anchor="middle" fill="#0B6B6B" font-family="Poppins, Arial, Helvetica, sans-serif" font-weight="700" font-size="260">AEM</text>
+
+    <!-- Circular text path for top and bottom -->
+    <path id="top-arc" d="M320,1000 A680,680 0 0,1 1680,1000" fill="none" />
+    <path id="bottom-arc" d="M1680,1000 A680,680 0 0,1 320,1000" fill="none" />
+
+    <text font-family="Poppins, Arial, Helvetica, sans-serif" font-weight="600" font-size="84" fill="#0B6B6B">
+      <textPath href="#top-arc" startOffset="50%" text-anchor="middle">ACTION FOR</textPath>
+    </text>
+
+    <text font-family="Poppins, Arial, Helvetica, sans-serif" font-weight="600" font-size="84" fill="#0B6B6B">
+      <textPath href="#bottom-arc" startOffset="50%" text-anchor="middle">EVERY MIND</textPath>
+    </text>
+  </g>
+</svg>
