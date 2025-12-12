@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AEM — Digital Products • Link in Bio</title>
+  <meta name="description" content="AEM — Premium digital downloads to elevate your workflow and content. Shop now or grab a freebie." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="AEM — Digital Products" />
+  <meta property="og:description" content="Premium digital downloads to elevate your workflow and content. Tap to explore products & freebies." />
+  <meta property="og:image" content="https://raw.githubusercontent.com/pranavalyapahi/AEM/main/assets/aem-logo.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://your-website-url.example" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AEM — Digital Products" />
+  <meta name="twitter:description" content="Premium digital downloads to elevate your workflow and content." />
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/pranavalyapahi/AEM/main/assets/aem-logo.svg" />
+
+  <!-- Mobile web app & icons -->
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#1ca3dd" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- JSON-LD Product Schema (update prices and urls for real product) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Product",
+    "name":"Main Digital Product",
+    "image":["https://raw.githubusercontent.com/pranavalyapahi/AEM/main/assets/aem-logo.svg"],
+    "description":"Premium digital pack to improve your workflow and content.",
+    "sku":"AEM-DIGI-001",
+    "offers":{
+      "@type":"Offer",
+      "url":"https://payhip.com/b/your-product-slug",
+      "priceCurrency":"USD",
+      "price":"19.00",
+      "availability":"https://schema.org/InStock"
+    }
+  }
+  </script>
+
+  <!-- Analytics & Pixels (placeholders) -->
+  <!-- Insert GA4 gtag snippet here if you want analytics wired -->
+  <!-- Insert Facebook Pixel base snippet here if you want FB events -->
+
+  <meta name="robots" content="index,follow">
+</head>
+<body>
+  <main class="wrap" id="root">
+    <header class="hero" role="banner">
+      <img src="logo.png" alt="AEM logo" class="logo" />
+      <h1>AEM Digital Products</h1>
+      <p class="lead">Premium downloads designed to elevate your workflow and content.</p>
+      <nav class="social-row" aria-label="Social and quick links">
+        <a class="insta-btn" href="https://instagram.com/pranavalyapahi" target="_blank" rel="noopener">Follow on Instagram</a>
+        <a class="shop-btn" href="#products">Visit Shop</a>
+      </nav>
+    </header>
+
+    <section id="products" class="cards" aria-labelledby="products-heading">
+      <h2 id="products-heading" class="sr-only">Products</h2>
+
+      <article class="card main-product" aria-labelledby="p1-title">
+        <picture>
+          <source srcset="https://via.placeholder.com/1200x700?text=Main+Product+Banner 1200w, https://via.placeholder.com/800x467?text=Main+Product+Banner 800w" sizes="(max-width:600px) 100vw, 900px">
+          <img class="card-img lazy" data-src="https://via.placeholder.com/1200x700?text=Main+Product+Banner" alt="Main product banner preview">
+        </picture>
+
+        <div class="card-body">
+          <h3 id="p1-title">Main Product Title</h3>
+          <p class="price"><strong>$19</strong> — one-time digital download</p>
+          <p>Short description that explains what it solves and why it’s valuable. Clear benefit-driven copy wins on mobile.</p>
+          <ul class="bullets">
+            <li>✔ Key benefit 1</li>
+            <li>✔ Key benefit 2</li>
+            <li>✔ Key benefit 3</li>
+          </ul>
+
+          <div class="actions">
+            <!-- Payhip primary purchase (modal behavior in app.js) -->
+            <a class="primary-cta buy-btn" href="https://payhip.com/b/your-product-slug" data-product-id="AEM-DIGI-001" role="button">Buy Now — $19</a>
+            <button class="secondary-cta quick-view" data-gallery='["https://via.placeholder.com/1200x700?text=Main+Product+Banner","https://via.placeholder.com/1200x700?text=Product+2"]' aria-haspopup="dialog">Preview</button>
+          </div>
+
+          <p class="small muted">Instant download after purchase • 30-day satisfaction guarantee</p>
+        </div>
+      </article>
+
+      <article class="card freebie" aria-labelledby="freebie-title">
+        <img class="card-img lazy" data-src="https://via.placeholder.com/1200x600?text=Freebie+Preview" alt="Freebie preview">
+        <div class="card-body">
+          <h3 id="freebie-title">Free Download</h3>
+          <p>Offer a freebie to collect emails or build trust with your audience.</p>
+          <div class="actions">
+            <a class="secondary-cta" id="get-freebie" href="#" target="_blank" rel="noopener">Get Freebie</a>
+            <button class="secondary-cta" id="subscribe-open">Subscribe</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" aria-labelledby="testi-heading">
+      <h2 id="testi-heading">What people say</h2>
+      <blockquote class="testimonial">
+        <p>"This product transformed my content workflow — highly recommended!"</p>
+        <cite>— @happycustomer</cite>
+      </blockquote>
+    </section>
+
+    <!-- Email capture -->
+    <section class="email-section" aria-labelledby="email-heading">
+      <h2 id="email-heading">Get updates & freebies</h2>
+      <p class="small">Join our list — promise no spam. We use Formspree / ConvertKit in production.</p>
+      <form id="email-form" class="email-form" action="https://formspree.io/f/your-form-id" method="POST">
+        <label for="email" class="sr-only">Email address</label>
+        <input id="email" aria-label="Email" name="email" type="email" placeholder="you@example.com" required>
+        <input type="hidden" name="_subject" value="New subscriber from Link-in-bio">
+        <button type="submit">Subscribe</button>
+      </form>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">FAQ</h2>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">How do I get the download?</button>
+        <div class="faq-a" hidden>After payment you will get an email containing the download link, or you will be redirected directly to the download page depending on the checkout provider.</div>
+      </div>
+    </section>
+
+    <footer class="site-footer" role="contentinfo">
+      <p>© <span id="year"></span> AEM. All rights reserved.</p>
+      <p class="muted">Built for Instagram — use this as your Link In Bio page.</p>
+    </footer>
+
+    <!-- Lightbox / gallery modal -->
+    <div id="lightbox" class="modal" role="dialog" aria-hidden="true" aria-label="Preview gallery">
+      <button class="modal-close" aria-label="Close preview">×</button>
+      <img id="lightbox-img" alt="Preview image">
+      <div class="modal-controls">
+        <button id="prev" aria-label="Previous image">‹</button>
+        <button id="next" aria-label="Next image">›</button>
+      </div>
+    </div>
+
+    <!-- Floating CTA -->
+    <a class="floating-cta buy-btn" href="https://payhip.com/b/your-product-slug" data-product-id="AEM-DIGI-001">Buy Now</a>
+  </main>
+
+  <script src="app.js" defer></script>
+  <script>
+    // small runtime touches
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

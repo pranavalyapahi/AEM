@@ -1,0 +1,20 @@
+{
+  "name": "AEM — Digital Products",
+  "short_name": "AEM",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eaf8ff",
+  "theme_color": "#1ca3dd",
+  "icons": [
+    {
+      "src": "assets/aem-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
